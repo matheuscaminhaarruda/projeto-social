@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+html, main{
+    height: 100vh;
+}
+
+main{
+    position: relative;
+    background-color: black;
+    background-image: url(../imagens/fundo-madeira.jpg);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: cover;
+}
+
+section#celular{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    height: 480px;
+    width: 240px;
+
+    background-image: url(../imagens/frame-iphone.png);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: cover;
+
+}
+
+iframe#tela{
+    position: relative;
+    top: 63px;
+    left: 17px;
+
+    height: 363px;
+    width: 206px;
+}
+
+section#social img{
+    height: 50px;
+    margin: 10px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 7px rgba(0, 0, 0, 0.699);
+    box-sizing: border-box;
+}
+
+section#social img:hover{
+    border: 2px solid white;
+    transform: translate(-5px, -5px);
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.753);
+    transition: transform 0.4s, border 0.3s;
+}
+
+section#social{
+    text-align: right;
+}
